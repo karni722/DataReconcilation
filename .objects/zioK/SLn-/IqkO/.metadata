@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ACME System 1 - Log In(1)",
+  "Type": "Screen",
+  "Id": "IqkObkyerUiXEMk9Mil-zQ",
+  "Reference": "xaRLnbbKOUy69U0x6tlHZA/IqkObkyerUiXEMk9Mil-zQ",
+  "ParentRef": "xaRLnbbKOUy69U0x6tlHZA/SLn-VdSyEk-it3BFldGVng",
+  "Created": "2026-04-18T18:20:51.9928557Z",
+  "Updated": "2026-04-18T18:20:51.9928557Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

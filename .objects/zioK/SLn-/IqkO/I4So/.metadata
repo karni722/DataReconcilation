@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Vendors Stock",
+  "Type": "Element",
+  "Id": "I4So36gwPUaMnWzuSBxaYw",
+  "Reference": "xaRLnbbKOUy69U0x6tlHZA/I4So36gwPUaMnWzuSBxaYw",
+  "ParentRef": "xaRLnbbKOUy69U0x6tlHZA/IqkObkyerUiXEMk9Mil-zQ",
+  "Created": "2026-04-18T19:10:05.1607062Z",
+  "Updated": "2026-04-18T19:10:05.1607062Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

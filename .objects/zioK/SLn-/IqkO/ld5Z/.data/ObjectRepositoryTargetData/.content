@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CjFFBvYmN0OU98WBI0vKXQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 0, 0" FullSelectorArgument="[&lt;webctrl parentid='dashmenu' tag='LI' innertext='Vendors Stock' /&gt;.ToString()]" Guid="422d95c9-8298-4a02-8305-0d23cbc27983" ScopeSelectorArgument="[&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;.ToString()]" SearchSteps="Selector" Version="V6" />
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

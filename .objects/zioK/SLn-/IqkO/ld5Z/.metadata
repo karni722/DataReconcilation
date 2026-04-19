@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Click",
+  "Type": "Element",
+  "Id": "ld5ZxfsUZ0Gity4uzxzTDg",
+  "Reference": "xaRLnbbKOUy69U0x6tlHZA/ld5ZxfsUZ0Gity4uzxzTDg",
+  "ParentRef": "xaRLnbbKOUy69U0x6tlHZA/IqkObkyerUiXEMk9Mil-zQ",
+  "Created": "2026-04-18T19:05:20.8642036Z",
+  "Updated": "2026-04-18T19:05:20.8642036Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

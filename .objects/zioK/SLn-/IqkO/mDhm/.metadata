@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Vendors(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "mDhmM4AYs0ieD7bK9tZOMw",
+  "Reference": "xaRLnbbKOUy69U0x6tlHZA/mDhmM4AYs0ieD7bK9tZOMw",
+  "ParentRef": "xaRLnbbKOUy69U0x6tlHZA/IqkObkyerUiXEMk9Mil-zQ",
+  "Created": "2026-04-19T08:13:28.2047106Z",
+  "Updated": "2026-04-19T08:13:28.2047106Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

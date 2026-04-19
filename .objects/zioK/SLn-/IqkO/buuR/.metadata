@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Vendor Code DE325476 F…",
+  "Type": "Element",
+  "Id": "buuRIAYJS0Wm2blJ2-I_Fg",
+  "Reference": "xaRLnbbKOUy69U0x6tlHZA/buuRIAYJS0Wm2blJ2-I_Fg",
+  "ParentRef": "xaRLnbbKOUy69U0x6tlHZA/IqkObkyerUiXEMk9Mil-zQ",
+  "Created": "2026-04-19T08:36:36.471888Z",
+  "Updated": "2026-04-19T08:36:36.471888Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
